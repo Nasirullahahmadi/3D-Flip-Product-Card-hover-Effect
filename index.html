@@ -1,26 +1,48 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <title>CSS 3D Flip Product Card Hover Effects</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
 
     <link rel="stylesheet" href="styleshhet.css">
 </head>
 <body>
-<div class="card">
-    <div class="cover"><img class="cover_image" src="product_image.jpg"></div>
-    <div class="product_details">
-        <div>
-            <img src="product_image.jpg" class="product_image">
-            <h3 class="product_name">New Apple Watch</h3>
-            <h2 class="product_price"><sup>$</sup>450</h2>
-            <a class="product_button" href="#">Buy Now</a>
+<main class="stage">
+    <h1 class="stage_title">Hover the card</h1>
+
+    <div class="card">
+        <div class="cover">
+            <span class="cover_badge">New</span>
+            <img class="cover_image" src="product_image.jpg" alt="Apple Watch">
+            <div class="cover_caption">
+                <span class="cover_brand">Apple</span>
+                <span class="cover_hint">Hover to reveal</span>
+            </div>
+        </div>
+
+        <div class="product_details">
+            <div class="product_inner">
+                <img src="product_image.jpg" class="product_image" alt="Apple Watch">
+                <h3 class="product_name">New Apple Watch</h3>
+                <p class="product_tagline">Series 9 &middot; 45mm GPS</p>
+                <div class="product_rating" aria-label="Rated 4.5 out of 5">
+                    <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span
+                        class="is_muted">&#9733;</span>
+                    <small>4.5 (218)</small>
+                </div>
+                <h2 class="product_price"><sup>$</sup>450<small>.00</small></h2>
+                <a class="product_button" href="#">Buy Now</a>
+            </div>
         </div>
     </div>
-</div>
+</main>
 
 </body>
 </html>
